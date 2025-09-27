@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Judson:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="../CSS/login.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="web">
+            <div class="logo">
+              <img src="../assets/logo.png" alt="">
+            </div>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="showroom.html">Showroom</a></li>
+                <li><a class="abtus" href="aboutus.html">About Us</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+        <div class="off-screen">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="cars.html">Cars</a></li>
+                <li><a href="showroom.html">Showroom</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+        <nav class="mobile">
+          <div class="ham">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+        <img id="image" src="../assets/loginpage.png" alt="">
+    </div>
+
+    <div class="login">
+        <h1>Sign In</h1>
+        <form id="form" onsubmit="">
+            <div class="input-box">
+                <label for="username">Username</label>
+                <input type="text" id="username">
+                <span class="error"></span>
+            </div>
+            <div class="input-box">
+                <label for="email">Email</label>
+                <input type="text" id="email">
+                <span class="error"></span>
+            </div>
+            <div class="input-box">
+                <label for="phonenumber">Phone Number</label>
+                <input type="text" id="phonenumber">
+                <span class="error"></span>
+            </div>
+            <div class="input-box">
+                <label for="password">Password</label>
+                <input type="password" id="password">
+                <span class="error"></span>
+            </div>
+            <div class="input-box">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword">
+                <span class="error"></span>
+            </div>
+            <div class="input-box">
+                <label for="checkbox"><a href="terms.html">I Agree the Terms and Service</a></label>
+                <input type="checkbox" id="checkbox" required>
+            </div>
+            <input type="submit" id="submit1" value="Create Account">
+        </form>
+    </div>
+
+    <script src="../JS/login.js"></script>
+    <script src="../JS/burgerbutton.js"></script>
+</body>
+</html>

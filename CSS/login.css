@@ -1,0 +1,327 @@
+body {
+    font-family: 'Judson', sans-serif;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.mobile{
+    display: none;
+}
+
+.off-screen{
+    background-color: rgba(0, 0, 0, 0.9);
+    height: 100%;
+    width: 100%;
+    max-width: 900px;
+    position: fixed;
+    top: 0;
+    right: -900px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 2rem;
+    transition: .3s ease;
+}
+
+.off-screen ul {
+    list-style: none;
+}
+
+.off-screen ul li a{
+    text-decoration: none;
+    color : #fff;
+}
+
+.off-screen.active{
+    z-index: 900;
+    right: 0;
+}
+
+.ham span{
+    z-index: 901;
+    height: 5px;
+    width: 80%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 25px;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50% ,-50%);
+    transition: .3s ease;
+}
+
+.ham span:nth-child(1){
+    top: 25%;
+}
+
+.ham span:nth-child(3){
+    top: 75%;
+}
+
+.ham.active span:nth-child(1){
+    top: 50%;
+    transform: translate(-50%,-50%) rotate(45deg)
+}
+
+.ham.active span:nth-child(2){
+    opacity: 0;
+}
+
+.ham.active span:nth-child(3){
+    top: 50%;
+    transform: translate(-50%,-50%) rotate(-45deg)
+}
+
+.web{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;   
+    left: 0;
+    top: 0;
+    padding: 0 40px;
+    width: 100%;
+    z-index: 1;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.logo img{
+    width: 30%;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    padding: 5px 10px;
+    list-style: none;
+    display: inline-block;
+    text-align: center;
+    position: relative; 
+}
+
+nav ul li a{
+    text-decoration: none;
+    text-align: center;
+    width: auto;
+    color: black;
+    font-size : 22px;
+}
+
+nav ul li:last-child a {
+    margin-right: 100px;
+}
+
+nav ul li:not(:last-child) {
+    margin-right: 50px; 
+}
+
+nav ul li:hover{
+    font-weight: bold;
+}
+#image {
+    position: absolute;
+}
+
+img {
+    width : 100%;
+}
+
+form input[type="text"],
+input[type="password"],
+input[type="email"]
+{
+    border: none;
+    background: none;
+    border-bottom: 1px solid black;
+    width: 100%;
+    margin-top: 4%;
+    margin-bottom: 2.5%;
+    font-size : 20px;
+}
+
+form input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-bottom: 2px solid #000; 
+}
+
+form
+{
+    display: flex;
+    flex-direction: column;
+    margin: 10%;
+    font-size : 20px;
+}
+
+input[type="submit"]
+{
+    width: 60%;
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 20%;
+    margin-right: 20%;
+    padding: 5%;
+    justify-content: center;
+}
+
+.login{
+    position: absolute;
+    background-color: #FBFBFB;
+    left: 31.5%;
+    right: 31.5%;
+    top: 22%;   
+    height: 95%;
+    border-radius: 18px;
+}
+
+.login h1
+{
+    text-align: center;
+}
+
+#submit1 {
+    color: white;
+    background-color : black;
+    font-size : 18px;
+    border-radius : 18px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box .error {
+    color: red;
+    font-size: 14px;
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+}
+
+.input-box.error input {
+    border-bottom: 2px solid red;
+}
+
+.input-box.success input {
+    border-bottom: 2px solid green;
+}
+
+@media screen and (min-width : 770px) and (max-width : 1024px){
+    .abtus
+    {
+        width: 80px;
+    }
+    .mobile {
+        display: none;
+    }
+    .off-screen {
+        display: none;
+    }
+    .web {
+        display: flex;
+    }
+    .nav-links {
+        display: flex;
+    }
+
+    .logo img {
+        width : 50%;
+        margin-left : 50px;
+    }
+
+    nav ul li {
+        display: flex;
+        padding : 0;
+    }
+
+    nav ul li a {
+        font-size : 21px;
+    }   
+    body {
+        background-image: url("../assets/loginpage1024t.jpeg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        height : 1100px;
+        width : 1024px;
+        object-fit: cover;
+    }
+
+    #image {
+        display: none;
+    }
+
+    .login {
+        width : 60%;
+        left: 20%;
+        right: 20%;
+        height : 850px;
+    }
+
+    #submit1 {
+        margin-bottom : 90px;
+        font-size : 25px;
+    }
+
+    label {
+        font-size : 25px;
+    }
+
+}
+
+@media screen and (max-width : 769px) {
+    .web{
+        display: none;
+    }
+    .mobile{
+        width: 100%;
+        padding: 2% 0%;
+        display: flex;
+        background-color: rgb(0, 0, 0);
+    }
+    .ham{
+        height: 50px;
+        width: 50px;
+        margin-left: auto;
+        position: relative;
+    }
+    body {
+        background-image: url("../assets/loginpage1024t.jpeg");
+        background-repeat: no-repeat;
+        background-size: cover; 
+        height : 1100px;
+        width : 769px; 
+        object-fit: cover;
+    }
+
+    #image {
+        display: none;
+    }
+
+    .login {
+        width : 60%;
+        left: 20%;
+        right: 20%;
+        height : 800px;
+    }
+
+    #submit1 {
+        margin-bottom : 90px;
+        font-size : 25px;
+    }
+
+    label {
+        font-size : 25px;
+    } 
+}
